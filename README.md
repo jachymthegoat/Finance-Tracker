@@ -2,6 +2,8 @@
 
 Tato aplikace vznikla jako minimalistický nástroj pro efektivní správu osobních financí. Jedná se o desktopovou aplikaci postavenou na webových technologiích, která klade důraz na čistý design, okamžitou odezvu a maximální soukromí uživatele.
 
+<img width="959" height="467" alt="networthvec" src="https://github.com/user-attachments/assets/3a4b85fe-f22d-47c9-9bec-0c3c4298591e" />
+
 ## ✨ Hlavní funkcionalita
 
 * 📊 **Okamžitý přehled:** Automatický výpočet čistého jmění (net worth) a odhadovaného měsíčního zhodnocení na základě zadaných úrokových sazeb.
