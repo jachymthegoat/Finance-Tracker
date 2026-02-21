@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <title>networth tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="main-content">
+    <header>
+        <div class="header-info">
+            <h1>networth</h1>
+            <span id="currentDateLabel" class="date-label"></span>
+        </div>
+        <div class="header-values">
+            <div id="netWorthValue" class="total-value">0 Kč</div>
+            <div id="monthlyGainValue" class="monthly-gain">+ 0 Kč / měsíc</div>
+        </div>
+    </header>
+
+    <div class="dashboard-grid">
+        <div class="data-entry-column">
+            <div class="card">
+                <div class="card-header">
+                    <h2>Majetek</h2>
+                    <button class="btn-add" onclick="addNewField('asset')">+</button>
+                </div>
+                <div id="assetsList" class="list-container"></div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <h2>Dluhy</h2>
+                    <button class="btn-add btn-danger" onclick="addNewField('liability')">+</button>
+                </div>
+                <div id="liabilitiesList" class="list-container"></div>
+            </div>
+
+            <div class="actions">
+                <button class="btn-save" onclick="saveData()">Uložit do paměti</button>
+            </div>
+        </div>
+
+        <div class="analysis-column">
+            <div class="chart-controls">
+                <button class="sub-tab-btn active" id="pieBtn" onclick="renderPieChart(this)">Koláč</button>
+                <button class="sub-tab-btn" onclick="renderLineChart(this)">Historie</button>
+            </div>
+            <div class="canvas-wrapper">
+                <canvas id="myChart"></canvas>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="renderer.js"></script>
+</body>
+</html>
